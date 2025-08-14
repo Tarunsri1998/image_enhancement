@@ -1,0 +1,5 @@
+pillow 
+torch 
+torchvision==0.15.1
+transformers 
+realesrgan
